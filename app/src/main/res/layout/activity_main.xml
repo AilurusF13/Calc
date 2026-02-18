@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/md_theme_background"
+    app:backgroundTintMode="screen"
+    tools:context=".MainActivity">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="0.dp"
+        android:layout_weight="4"
+        app:cardBackgroundColor="@color/md_theme_primaryContainer"
+        app:cardCornerRadius="16.dp"
+        android:layout_margin="16.dp"
+        app:contentPadding="10.dp">
+
+        <TextView
+            android:id="@+id/input"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical|end"
+            android:maxLength="16"
+            android:paddingHorizontal="16.dp"
+            android:singleLine="true"
+            android:text="@string/calculus"
+            android:textColor="@color/md_theme_onPrimary"
+            android:textAlignment="gravity"
+            android:textAppearance="@style/TextAppearance.Material3.TitleMedium"
+            android:textSize="34sp" />
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        app:cardBackgroundColor="@color/md_theme_tertiaryContainer"
+        android:layout_height="0.dp"
+        android:layout_margin="16.dp"
+        app:cardCornerRadius="16.dp"
+        android:layout_weight="2">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/lastInput"
+                android:text="@string/lastInput"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical|start"
+                android:textColor="@color/md_theme_onTertiary"
+                android:textSize="24sp"
+                android:paddingStart="64.dp"
+                android:layout_weight="1" />
+
+            <TextView
+                android:id="@+id/operation"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_weight="1.6"
+                android:gravity="center_vertical|center"
+                android:textColor="@color/md_theme_onTertiary"
+                android:textSize="32sp"
+                android:text="@string/operation" />
+
+            <TextView
+                android:id="@+id/result"
+                android:layout_weight="1"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical|end"
+                android:paddingEnd="64.dp"
+                android:text="@string/result"
+                android:textAlignment="gravity"
+                android:textColor="@color/md_theme_onTertiary"
+                android:textSize="24sp" />
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="0.dp"
+        android:columnCount="4"
+        android:rowCount="5"
+        android:layout_margin="8.dp"
+        android:paddingBottom="16.dp"
+        android:paddingHorizontal="16.dp"
+        android:layout_weight="10">
+
+        <Button android:id="@+id/button_C" style="@style/CalculatorButton" android:text="@string/c" />
+        <Button android:id="@+id/button_CE" style="@style/CalculatorButton" android:text="@string/ce" />
+        <Button android:id="@+id/button_divide" style="@style/CalculatorButton" android:text="@string/divide" />
+        <Button android:id="@+id/button_multiply" style="@style/CalculatorButton" android:text="@string/mult" />
+
+        <Button android:id="@+id/button_7" style="@style/CalculatorButton" android:text="@string/_7" />
+        <Button android:id="@+id/button_8" style="@style/CalculatorButton" android:text="@string/_8" />
+        <Button android:id="@+id/button_9" style="@style/CalculatorButton" android:text="@string/_9" />
+        <Button android:id="@+id/button_minus" style="@style/CalculatorButton" android:text="@string/minus" />
+
+        <Button android:id="@+id/button_4" style="@style/CalculatorButton" android:text="@string/_4" />
+        <Button android:id="@+id/button_5" style="@style/CalculatorButton" android:text="@string/_5" />
+        <Button android:id="@+id/button_6" style="@style/CalculatorButton" android:text="@string/_6" />
+        <Button android:id="@+id/button_plus" style="@style/CalculatorButton" android:text="@string/plus" />
+
+        <Button android:id="@+id/button_1" style="@style/CalculatorButton" android:text="@string/_1" />
+        <Button android:id="@+id/button_2" style="@style/CalculatorButton" android:text="@string/_2" />
+        <Button android:id="@+id/button_3" style="@style/CalculatorButton" android:text="@string/_3" />
+
+        <Button
+            android:id="@+id/button_equals"
+            style="@style/CalculatorButton"
+            android:layout_rowSpan="2"
+            android:text="@string/equal" />
+
+        <Button
+            android:id="@+id/button_0"
+            style="@style/CalculatorButton"
+            android:layout_columnSpan="2"
+            android:text="@string/_0" />
+
+        <Button android:id="@+id/button_dot" style="@style/CalculatorButton" android:text="@string/dot" />
+
+    </GridLayout>
+
+</LinearLayout>
