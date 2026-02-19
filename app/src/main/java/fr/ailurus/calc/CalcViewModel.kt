@@ -56,27 +56,19 @@ class CalcViewModel : ViewModel() {
     }
 
     fun plus() {
-        previousInput.value = input.value
-        input.value = ""
-        operator.value = Operator.PLUS
+        Operator.PLUS.apply()
     }
 
     fun minus() {
-        previousInput.value = input.value
-        input.value = ""
-        operator.value = Operator.MINUS
+        Operator.MINUS.apply()
     }
 
     fun multiply() {
-        previousInput.value = input.value
-        input.value = ""
-        operator.value = Operator.MULTIPLY
+        Operator.MULTIPLY.apply()
     }
 
     fun divide() {
-        previousInput.value = input.value
-        input.value = ""
-        operator.value = Operator.DIVIDE
+        Operator.DIVIDE.apply()
     }
 
     fun actionEquals() {
@@ -109,6 +101,19 @@ class CalcViewModel : ViewModel() {
         }
 
         input.value = result.value
+    }
+
+
+    fun Operator.apply(){
+
+        // Auto equals when there is a value left
+        if (previousInput.value != ""){
+            actionEquals()
+        }
+
+        previousInput.value = input.value
+        input.value = ""
+        operator.value = this
     }
 
     fun Double.toStringFormat(): String{
