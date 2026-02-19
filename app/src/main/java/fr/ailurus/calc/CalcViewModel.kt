@@ -117,7 +117,7 @@ class CalcViewModel : ViewModel() {
     }
 
     fun Double.toStringFormat(): String{
-        val df = DecimalFormat("#.######") // TODO How many # ?
+        val df = DecimalFormat("#.################") // TODO How many # ?
         return df.format(this)
     }
 }
